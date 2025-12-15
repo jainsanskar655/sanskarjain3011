@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About & Skills – Sanskar Jain</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "@google/generative-ai": "https://esm.run/@google/generative-ai"
+    }
+  }
+  </script>
+  <script defer src="script.js"></script>
+  <script defer src="chatbot.js"></script>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container nav-container">
+    <div class="logo">
+      <div class="logo-photo"><img src="image copy.png"></div>
+      <div>
+        <div class="logo-text-main">Sanskar Jain</div>
+        <div class="logo-text-sub">Product Specialist · Enterprise Solutioning</div>
+      </div>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="about.html">About & Skills</a></li>
+        <li><a href="insights.html">Insights</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+<section class="section fade-up">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-kicker">About</div>
+      <h2>About Sanskar</h2>
+    </div>
+
+    <div class="card">
+      <p class="muted">I’m a Product Specialist at Anakage, helping enterprises scale digital adoption through tailored product demos, solutioning, and hands-on proof-of-concepts (POCs). I work closely with customers to ensure our platform solves real problems—delivering measurable value and business impact.</p>
+
+      <p class="muted">My responsibilities span across pre-sales, technical enablement, and strategic consultation. I lead product walkthroughs, drive POCs from initiation to closure, handle technical Q&A, and support feasibility analysis and business case development.</p>
+
+      <p class="muted">Beyond customer-facing work, I contribute to product improvement through structured feedback loops, gap analysis, and market research—helping align product evolution with enterprise needs.</p>
+
+      <p class="muted">I’m passionate about bridging product and business—reducing friction, improving onboarding, and achieving measurable digital adoption outcomes.</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="section fade-up">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-kicker">Skills</div>
+      <h2>Core strengths.</h2>
+    </div>
+
+    <div class="skills-list">
+      <div class="skill-row">
+        <div class="skill-label">Pre-Sales Technical Consulting</div>
+        <div class="skill-bar-wrap"><div class="skill-bar" data-value="90"></div></div>
+      </div>
+
+      <div class="skill-row">
+        <div class="skill-label">Product Demonstration</div>
+        <div class="skill-bar-wrap"><div class="skill-bar" data-value="92"></div></div>
+      </div>
+
+      <div class="skill-row">
+        <div class="skill-label">Technical Sales</div>
+        <div class="skill-bar-wrap"><div class="skill-bar" data-value="85"></div></div>
+      </div>
+
+      <div class="skill-row">
+        <div class="skill-label">Business Case Preparation</div>
+        <div class="skill-bar-wrap"><div class="skill-bar" data-value="82"></div></div>
+      </div>
+
+      <div class="skill-row">
+        <div class="skill-label">Consulting & Stakeholder Alignment</div>
+        <div class="skill-bar-wrap"><div class="skill-bar" data-value="88"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section fade-up">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-kicker">Gallery</div>
+      <h2>A quick visual introduction.</h2>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="image.png">
+        <div class="gallery-caption">CYBERAI Summit 2025.</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="gallery-1.png">
+        <div class="gallery-caption">Dubai evening – digital transformation reflections.</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="gallery-3.png">
+        <div class="gallery-caption">At Anakage office.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  © <span id="year"></span> Sanskar Jain 
+  <div class="footer-links">
+    <a href="mailto:jainsanskar655@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/jainsanskar3011">LinkedIn</a>
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

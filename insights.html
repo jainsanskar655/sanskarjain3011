@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Insights – Sanskar Jain</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "@google/generative-ai": "https://esm.run/@google/generative-ai"
+    }
+  }
+  </script>
+  <script defer src="script.js"></script>
+  <script defer src="chatbot.js"></script>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container nav-container">
+    <div class="logo">
+      <div class="logo-photo"><img src="image copy.png"></div>
+      <div>
+        <div class="logo-text-main">Sanskar Jain</div>
+        <div class="logo-text-sub">Product Specialist · Enterprise Solutioning</div>
+      </div>
+    </div>
+
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About & Skills</a></li>
+        <li><a class="active" href="insights.html">Insights</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+<section class="section fade-up">
+  <div class="container">
+
+    <div class="section-header">
+      <div class="section-kicker">LinkedIn</div>
+      <h2>Selected posts.</h2>
+    </div>
+
+    <div class="grid-3">
+
+      <div class="card">
+        <h3>Consulting excellence & digital transformation</h3>
+        <p class="muted">
+          Thoughts on consulting excellence and building trust with enterprise clients.
+        </p>
+        <a href="https://www.linkedin.com/posts/jainsanskar3011_digitaltransformation-consultingexcellence-activity-7401607999431254016-_dcl" target="_blank">
+          Read on LinkedIn →
+        </a>
+      </div>
+
+      <div class="card">
+        <h3>Highlights from CYBERAI 2025</h3>
+        <p class="muted">
+          Takeaways from Dubai — where AI, cybersecurity & enterprise IT converge.
+        </p>
+        <a href="https://www.linkedin.com/posts/jainsanskar3011_dubai-cyberai2025-ai-activity-7371901295391125505-NgB_" target="_blank">
+          Read on LinkedIn →
+        </a>
+      </div>
+
+      <div class="card">
+        <h3>More reflections</h3>
+        <p class="muted">
+          For more updates on product, consulting, and pre-sales…
+        </p>
+        <a href="https://www.linkedin.com/in/jainsanskar3011" target="_blank">
+          Visit my profile →
+        </a>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<footer class="site-footer">
+  © <span id="year"></span> Sanskar Jain
+  <div class="footer-links">
+    <a href="mailto:jainsanskar655@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/jainsanskar3011">LinkedIn</a>
+  </div>
+</footer>
+
+  <script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+<script src="script.js"></script>
+<script src="chatbot.js"></script>
+
+</body>
+</html>
